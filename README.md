@@ -42,3 +42,11 @@ what changed in each version. Each release's notes here list its changes too.
 
 Install the newer setup the same way and restart Automation Studio: a running Automation Studio keeps the version it
 started with. The agent skills in your own folders follow at that start; then start new agent sessions.
+
+## Terms of use
+
+ASMCP is provided "as is", without warranty of any kind, express or implied. It is not an officially supported
+product: there is no support, maintenance or obligation to fix or update it. You use it entirely at your own risk. The
+authors and publishers accept no responsibility or liability for any damage or loss that arises from its use, including
+damage to machines, controllers, projects or data. AI agents can make wrong changes: check and test every change before
+it runs on a machine. By downloading or installing ASMCP you accept these terms.
